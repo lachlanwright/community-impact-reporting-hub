@@ -1,0 +1,2 @@
+id,clientId,programId,assignedStaffId,riskLevel,caseStatus,closureReason,openedAt,closedAt,attendanceRate,region,createdAt,updatedAt
+CA900,C900,P001,S001,Low,Open,,2026-03-01,,85,Metro North,2026-03-01,2026-03-01

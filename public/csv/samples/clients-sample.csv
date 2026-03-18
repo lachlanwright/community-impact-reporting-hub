@@ -1,0 +1,2 @@
+id,firstName,lastName,dateOfBirth,gender,cohort,referralSource,region,status,createdAt,updatedAt
+C900,Sample,Client,1998-01-01,Female,Youth Transition,School Counsellor,Metro North,Active,2026-03-01,2026-03-01
